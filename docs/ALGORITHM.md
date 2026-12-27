@@ -1,6 +1,6 @@
 # 概率算法 / 確率計算
 
-[中文](#中文) · [日本語](#日本語) · [MIT](../LICENSE)
+[中文首页](../README.md) · [日本語トップ](../README.ja.md) · [中文](#中文) · [日本語](#日本語) · [MIT](../LICENSE)
 
 ## 中文
 
@@ -15,6 +15,29 @@ npm test
 ```
 
 唯一的开发依赖是 TypeScript。构建会把 JavaScript 模块和类型声明写入 `dist/`。测试会重新构建，再使用 Node.js 内置的测试工具。计算和测试均可离线运行，无须安装游戏、登录账号或导入档案。
+
+### 限定灵子池的十连
+
+举个例子，假设「絆心の観測」已经连续 60 抽没出 ★5，想看接下来的 10 抽至少出一次 ★5 的概率。把下面这段代码保存到仓库根目录的 `example.mjs`，运行 `node example.mjs`。参数取自[日服观测规则](SOURCES.md)。
+
+```js
+import { rateAt } from './dist/rules/schedule.js'
+import { probabilityNoGold } from './dist/prob/engine.js'
+
+const anima = {
+  base: 0.012,
+  steps: [
+    { fromPull: 61, untilPull: 70, deltaPerPull: 0.02 },
+    { fromPull: 71, untilPull: 79, deltaPerPull: 0.08 },
+  ],
+  hardPity: 80,
+}
+
+console.log(rateAt(anima, 61))
+console.log(1 - probabilityNoGold(anima, 10, 60))
+```
+
+第一行输出对应下一抽的概率 **3.2%**。第二行是连续 10 抽至少出一次 ★5 的概率，约 **73.36%**。这里要逐抽计算，因为每次未出 ★5 后，下一抽的概率都会变化。
 
 ### 试算
 
@@ -63,6 +86,29 @@ npm test
 ```
 
 開発用の依存パッケージは TypeScript のみです。ビルドすると JavaScript モジュールと型定義が `dist/` に出力されます。テスト時にもビルドを行い、Node.js 標準のテスト機能を使います。依存パッケージの導入後はオフラインで計算・テストできます。ゲームのインストール、ログイン、履歴の取り込みは不要です。
+
+### 絆心の観測での10連
+
+例えば「絆心の観測」で 60 回連続して ★5 が出なかった場合、次の 10 回で少なくとも 1 回は ★5 が出る確率を求めてみます。[日本版の観測ルール](SOURCES.ja.md)を使った以下の例をルートに `example.mjs` として保存し、`node example.mjs` を実行します。
+
+```js
+import { rateAt } from './dist/rules/schedule.js'
+import { probabilityNoGold } from './dist/prob/engine.js'
+
+const anima = {
+  base: 0.012,
+  steps: [
+    { fromPull: 61, untilPull: 70, deltaPerPull: 0.02 },
+    { fromPull: 71, untilPull: 79, deltaPerPull: 0.08 },
+  ],
+  hardPity: 80,
+}
+
+console.log(rateAt(anima, 61))
+console.log(1 - probabilityNoGold(anima, 10, 60))
+```
+
+1 行目は次の 1 回で出る確率 **3.2%**、2 行目は次の 10 回で少なくとも 1 回出る確率 **約 73.36%** に相当します。この区間では ★5 が出ないたびに次の出現率が上がるため、1 回ごとに計算します。
 
 ### 計算例
 
