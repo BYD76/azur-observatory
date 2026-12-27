@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "description": "Probability engine and rate schedules from Azur Observatory",
-  "author": "BYD 76",
+  "author": "白叶Lucet",
   "license": "MIT",
   "engines": {
     "node": ">=22"
