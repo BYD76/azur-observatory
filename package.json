@@ -1,0 +1,19 @@
+{
+  "name": "azur-observatory-probability",
+  "version": "0.9.2",
+  "private": true,
+  "type": "module",
+  "description": "Probability engine and rate schedules from Azur Observatory",
+  "author": "BYD 76",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test test/engine.test.mjs"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3"
+  }
+}
