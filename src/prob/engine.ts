@@ -71,13 +71,15 @@ export function probabilityNoGold(schedule: RateSchedule, nPulls: number, startC
 
 /**
  * 下一颗 ★5 出现在第几抽（从当前状态起算，1..hardPity-startCounter）的分布。
- * 返回 pmf（索引 j-1 = 第 j 抽出金的概率）、期望、中位数与分位数查询。
+ * 返回 pmf（索引 j-1 = 第 j 抽首次出金的概率）、期望、中位数、众数与分位数查询。
  */
 export interface NextGoldDistribution {
   pmf: number[];
   survival: number[];
   meanPulls: number;
   medianPulls: number;
+  /** 从当前垫抽起，下一金最可能出现在第几抽。并列取最早的一抽。 */
+  modePulls: number;
   /** 最小抽数 n 使 P(下一金 ≤ n) ≥ p；p ∈ (0,1] */
   quantile(p: number): number;
   /** 最坏情况抽数（硬保底） */
@@ -94,11 +96,13 @@ export function nextGoldDistribution(schedule: RateSchedule, startCounter = 0): 
 
   const pmf: number[] = new Array(maxPulls).fill(0);
   const survival: number[] = new Array(maxPulls).fill(0);
+  let modePulls = 1;
   let survive = 1;
   for (let j = 1; j <= maxPulls; j++) {
     const c = startCounter + j - 1;
     const p = rates[c]!;
     pmf[j - 1] = survive * p;
+    if (pmf[j - 1]! > pmf[modePulls - 1]!) modePulls = j;
     survive *= 1 - p;
     // 直接保存连抽未中的乘积，避免用 1 - CDF 在保底附近留下舍入误差。
     survival[j - 1] = survive;
@@ -114,7 +118,7 @@ export function nextGoldDistribution(schedule: RateSchedule, startCounter = 0): 
     }
     return maxPulls;
   };
-  return { pmf, survival, meanPulls, medianPulls: quantile(0.5), quantile, maxPulls };
+  return { pmf, survival, meanPulls, medianPulls: quantile(0.5), modePulls, quantile, maxPulls };
 }
 
 /** 从"全新循环"出发，两颗 ★5 之间的期望抽数（更新过程均值）。 */

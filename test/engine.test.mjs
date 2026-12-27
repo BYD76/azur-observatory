@@ -29,6 +29,7 @@ test('waiting time and the chance of no hit agree at every starting counter', ()
   for (let start = 0; start < curve.hardPity; start++) {
     const next = nextGoldDistribution(curve, start);
     near(total(next.pmf), 1);
+    assert.equal(next.modePulls, next.pmf.indexOf(Math.max(...next.pmf)) + 1);
     assert.equal(next.quantile(1), curve.hardPity - start);
     for (let n = 0; n <= curve.hardPity; n++) {
       const miss = rates.slice(start, start + n).reduce((p, rate) => p * (1 - rate), 1);
@@ -38,6 +39,29 @@ test('waiting time and the chance of no hit agree at every starting counter', ()
   }
   near(expectedPullsPerGold(curve), nextGoldDistribution(curve).meanPulls);
   assert.equal(nextGoldDistribution({ ...curve, overrides: { 3: 1 } }).quantile(1), 3);
+});
+
+test('the next five-star mode counts additional pulls from the current counter', () => {
+  const anima = {
+    base: 0.012,
+    steps: [
+      { fromPull: 61, untilPull: 70, deltaPerPull: 0.02 },
+      { fromPull: 71, untilPull: 79, deltaPerPull: 0.08 },
+    ],
+    hardPity: 80,
+  };
+  const fresh = nextGoldDistribution(anima);
+  near(fresh.meanPulls, 46.6982034853778);
+  assert.equal(fresh.medianPulls, 58);
+  assert.equal(fresh.modePulls, 66);
+  assert.equal(nextGoldDistribution(anima, 60).modePulls, 6);
+  assert.equal(nextGoldDistribution(anima, 79).modePulls, 1);
+});
+
+test('equal first-hit probabilities select the earliest most likely pull', () => {
+  const tied = nextGoldDistribution({ base: 0.2, steps: [], overrides: { 2: 0.5 }, hardPity: 3 });
+  assert.deepEqual(tied.pmf, [0.2, 0.4, 0.4]);
+  assert.equal(tied.modePulls, 2);
 });
 
 test('dynamic programming matches enumeration for counts, counters and tail probabilities', () => {
