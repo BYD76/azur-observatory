@@ -2,23 +2,17 @@
 
 **星原観測所 · 観測履歴の自動集計と分析**　｜　[白叶Lucet](https://github.com/BYD76) · Windows x64 · 日服 / 日本版
 
-**[下载 0.9.7 Beta 早期公开测试版](https://github.com/BYD76/azur-observatory/releases/tag/v0.9.7)**　·　[安装与导入](docs/GUIDE.md#start)　·　[更新说明](docs/RELEASE-0.9.7.md)　·　[问题反馈](https://github.com/BYD76/azur-observatory/issues)
-
-**[0.9.7 Beta 早期公開テスト版をダウンロード](https://github.com/BYD76/azur-observatory/releases/tag/v0.9.7)**　·　[導入手順](docs/GUIDE.md#start)　·　[リリースノート](docs/RELEASE-0.9.7.md)　·　[不具合の報告](https://github.com/BYD76/azur-observatory/issues)
-
-我为自己的《蓝色星原：旅谣》日服账号做了这个非官方工具，想知道一共抽了多少次、离保底还有多远，以及手里的资源够不够抽下一个角色。现在也开放给其他玩家免费试用。它能读取和整理履历，抽卡始终由玩家自己操作。
-
-『アズールプロミリア』日本版で、これまで何回引いたのか、天井まであと何回か、次のキャラに手持ちが足りるかを知りたくて作った非公式ツールです。自分用に作ったものを無料で公開しています。履歴の読み取りと集計は自動化できますが、観測はプレイヤー自身が行います。
-
-> **建议先[手动导入截图或文本](docs/GUIDE.md#import)。** 新增的 Esc 画面核对仍待日服实机验证。单次自动翻页和[持续自动采集](docs/GUIDE.md#capture)都会模拟键鼠，可能误操作或导致账号受限、停用。持续自动采集默认关闭。
+> **0.9.7 Beta 已撤回，暂停下载。** 实机测试发现，程序按 Esc 打开玩家菜单后，可能一直等到超时，无法进入观测履历。已安装的用户请暂停单次采集，并在「设置」关闭自动采集。请保留本机档案。
 >
-> **まずは[画像やテキストの手動取り込み](docs/GUIDE.md#import)をおすすめします。** 新しい Esc キーによる画面確認は日本版の実機で未検証です。一括取得も[継続的な自動取得](docs/GUIDE.md#capture)もキーやマウスを操作するため、誤操作やアカウントの制限・停止につながるおそれがあります。継続的な自動取得は初期設定でオフです。
+> **0.9.7 Beta の配布を停止しました。** 実機で、Esc キーでプレイヤーメニューを開いた後にタイムアウトし、観測履歴に進めない場合があることを確認しました。すでにお使いの方は手動での読み取りを控え、「設定」で自動取得をオフにしてください。PC 内の記録は削除しないでください。
 
-## 下载与更新 · ダウンロードと更新
+[手动导入](docs/GUIDE.md#import)　·　[备份档案](docs/GUIDE.md#backup)　·　[撤回说明](docs/RELEASE-0.9.7.md)　·　[问题反馈](https://github.com/BYD76/azur-observatory/issues)
 
-打开[发布页](https://github.com/BYD76/azur-observatory/releases/tag/v0.9.7)的 **Assets**，安装版选 `-x64.exe`，便携版选 `-portable.exe`。只需下载其中一个。两份程序均未使用 Windows 代码签名，请按[指南](docs/GUIDE.md#start)核对 SHA-256。Beta 需手动下载，应用内更新只检查正式版。
+[手動で取り込む](docs/GUIDE.md#import)　·　[バックアップ](docs/GUIDE.md#backup)　·　[配布停止のお知らせ](docs/RELEASE-0.9.7.md)　·　[不具合の報告](https://github.com/BYD76/azur-observatory/issues)
 
-[リリースページ](https://github.com/BYD76/azur-observatory/releases/tag/v0.9.7)の **Assets** から、インストール版は `-x64.exe`、ポータブル版は `-portable.exe` を選びます。どちらか 1 つで十分です。Windows のコード署名はないため、[手順に沿って](docs/GUIDE.md#start) SHA-256 を確認してください。ベータ版は手動で入手します。アプリ内の更新確認は正式版のみが対象です。
+我为自己的《蓝色星原：旅谣》日服账号做了这个非官方工具，用来整理抽卡履历、查看保底进度、规划手里的资源。抽卡始终由玩家自己操作。公开的概率算法和测试仍可查阅。
+
+『アズールプロミリア』日本版で自分の観測履歴を整理し、天井までの回数や予算を確認するために作った非公式ツールです。観測はご自身で行ってください。確率計算のコードとテストは引き続き公開しています。
 
 只支持一个游戏账号。记录保存在本机，重装或换电脑前请[导出备份](docs/GUIDE.md#backup)。备份未加密，可能保留已删除的记录，切勿上传到公开页面。
 
