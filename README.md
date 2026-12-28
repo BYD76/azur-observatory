@@ -2,23 +2,27 @@
 
 **星原観測所 · 観測履歴の自動集計と分析**　｜　白叶Lucet · Windows x64 · 日服 / 日本版
 
-**[下载 0.1.0.2 Beta](https://github.com/BYD76/azur-observatory/releases/tag/v0.1.0.2-Beta)** · [安装版](https://github.com/BYD76/azur-observatory/releases/download/v0.1.0.2-Beta/AzurObservatory-0.1.0.2-Beta-x64.exe) · [便携版](https://github.com/BYD76/azur-observatory/releases/download/v0.1.0.2-Beta/AzurObservatory-0.1.0.2-Beta-portable.exe) · [使用指南](docs/GUIDE.md)
+**[下载 0.1.0.3 Beta](https://github.com/BYD76/azur-observatory/releases/tag/v0.1.0.3-Beta)** · [中文安装版](https://github.com/BYD76/azur-observatory/releases/download/v0.1.0.3-Beta/AzurObservatory-0.1.0.3-Beta-x64.exe) · [中文便携版](https://github.com/BYD76/azur-observatory/releases/download/v0.1.0.3-Beta/AzurObservatory-0.1.0.3-Beta-portable.exe) · [使用指南](docs/GUIDE.md)
 
-**[0.1.0.2 Beta をダウンロード](https://github.com/BYD76/azur-observatory/releases/tag/v0.1.0.2-Beta)** · [インストール版](https://github.com/BYD76/azur-observatory/releases/download/v0.1.0.2-Beta/AzurObservatory-0.1.0.2-Beta-x64.exe) · [ポータブル版](https://github.com/BYD76/azur-observatory/releases/download/v0.1.0.2-Beta/AzurObservatory-0.1.0.2-Beta-portable.exe) · [使い方](docs/GUIDE.md)
+**[0.1.0.3 Beta をダウンロード](https://github.com/BYD76/azur-observatory/releases/tag/v0.1.0.3-Beta)** · [日本語インストール版](https://github.com/BYD76/azur-observatory/releases/download/v0.1.0.3-Beta/AzurObservatory-0.1.0.3-Beta-ja-x64.exe) · [日本語ポータブル版](https://github.com/BYD76/azur-observatory/releases/download/v0.1.0.3-Beta/AzurObservatory-0.1.0.3-Beta-ja-portable.exe) · [使い方](docs/GUIDE.md)
 
 我为自己的《蓝色星原：旅谣》日服账号做了这个非官方工具。它能整理抽卡履历、查看各池保底进度、估算资源够抽多少次。只管理一个游戏账号，抽卡由你自己操作。
 
 『アズールプロミリア』日本版で自分用に作った非公式ツールです。観測履歴を整理し、天井までの回数や手持ちで何回引けるかを確認できます。管理できるのは 1 アカウントのみです。ガチャはご自身で引いてください。
 
-> **旧版用户请先备份。** [1.0.0 已撤回](docs/RELEASE-1.0.0.md)。旧版不会提示这次更新。请关闭自动采集，导出 JSON，从托盘退出，再手动换用同一渠道的公开版。迁移后请勿降级。[查看步骤](docs/GUIDE.md#backup)
+> **从 0.9.x 或 1.0.0 迁移前请先备份。** [1.0.0 已撤回](docs/RELEASE-1.0.0.md)。这些版本不会提示更新到 Beta。请关闭自动采集，导出 JSON，从托盘退出，再手动换用同一渠道的公开版。迁移后请勿降级。[查看步骤](docs/GUIDE.md#backup)
 >
-> **旧版をお使いの方は、まずバックアップを。** [1.0.0 は配布停止中です](docs/RELEASE-1.0.0.md)。旧版には今回の更新が表示されません。自動読み取りをオフにし、JSON を書き出してトレイから終了します。同じ配布元の公開版へ手動で移行し、旧版には戻さないでください。[移行手順](docs/GUIDE.md#backup)
+> **0.9.x または 1.0.0 から移行する前にバックアップを。** [1.0.0 は配布停止中です](docs/RELEASE-1.0.0.md)。これらのバージョンでは Beta への更新は案内されません。自動読み取りをオフにし、JSON を書き出してトレイから終了します。同じ配布元の公開版へ手動で移行し、旧版には戻さないでください。[移行手順](docs/GUIDE.md#backup)
 
 ## 开始使用 · はじめに
 
-安装版和便携版任选一个。两者启动时都请求管理员权限，EXE 未经 Windows 代码签名。可用 [SHA256SUMS.txt](https://github.com/BYD76/azur-observatory/releases/download/v0.1.0.2-Beta/SHA256SUMS.txt) 核对下载文件。[本次改动](docs/RELEASE-0.1.0.2-Beta.md)
+两个入口提供同一款软件，功能、档案和更新渠道相同。选中文或日文，安装向导和首次启动的界面就默认使用该语言。已手动选过界面语言的，程序会沿用原设置。
 
-インストール版とポータブル版から一方を選んでください。どちらも起動時に管理者権限を求めます。EXE に Windows のコード署名はありません。[SHA256SUMS.txt](https://github.com/BYD76/azur-observatory/releases/download/v0.1.0.2-Beta/SHA256SUMS.txt) でダウンロードしたファイルを照合できます。[今回の変更点](docs/RELEASE-0.1.0.2-Beta.md)
+どちらも同じアプリで、機能・保存データ・更新の配信元は共通です。インストール画面と初回起動時の表示言語は、ダウンロード時に選んだ言語になります。アプリで以前に手動で選んだ言語があれば、その設定が優先されます。
+
+安装版和便携版任选一个。两者启动时都请求管理员权限，EXE 未经 Windows 代码签名。可用 [SHA256SUMS.txt](https://github.com/BYD76/azur-observatory/releases/download/v0.1.0.3-Beta/SHA256SUMS.txt) 核对下载文件。[本次改动](docs/RELEASE-0.1.0.3-Beta.md)
+
+インストール版とポータブル版から一方を選んでください。どちらも起動時に管理者権限を求めます。EXE に Windows のコード署名はありません。[SHA256SUMS.txt](https://github.com/BYD76/azur-observatory/releases/download/v0.1.0.3-Beta/SHA256SUMS.txt) でダウンロードしたファイルを照合できます。[今回の変更点](docs/RELEASE-0.1.0.3-Beta.md)
 
 > **采集可能导致封号。** 单次和持续采集都会模拟键鼠，有误操作和账号停用风险。不想让程序操作游戏，可以[手动导入截图、文本或表格](docs/GUIDE.md#import)。
 >
@@ -32,9 +36,9 @@
 
 履歴と画像は PC 上で処理します。クラウドからの復元はできません。利用条件への同意後、お知らせ・図鑑・攻略情報を取得し、既定では GitHub で更新も確認します。接続先には IP アドレスなどの通信情報が伝わります。[データとプライバシー](docs/SOURCES.md#data)
 
-**采集要多久？** 本次 Beta 在 1920×1080 普通窗口读取五类履历，共约 100 页。每页核对两遍，连同检查背包和返回大世界，约用 **6 分 43 秒**。实际耗时取决于页数、电脑性能和游戏响应。
+**采集要多久？** 以 0.1.0.2 Beta 的一次采集为例，在 1920×1080 普通窗口读取五类履历，共约 100 页。每页核对两遍，连同检查背包和返回大世界，约用 **6 分 43 秒**。实际耗时取决于页数、电脑性能和游戏响应。
 
-**取得にかかる時間**　今回の Beta では、1920×1080 のウィンドウモードで 5 種類の履歴（計約 100 ページ）を各 2 回読み取り、バッグの確認からフィールドに戻るまでを含めて約 **6 分 43 秒** かかりました。ページ数や PC の性能、ゲームの応答速度によって変わります。
+**取得にかかる時間**　0.1.0.2 Beta での一例です。1920×1080 のウィンドウモードで 5 種類の履歴（計約 100 ページ）を各 2 回読み取り、バッグの確認からフィールドに戻るまでを含めて約 **6 分 43 秒** かかりました。ページ数や PC の性能、ゲームの応答速度によって変わります。
 
 ## 60 抽没出 ★5，接下来呢？ · 60 回連続で ★5 が出なかったら？
 

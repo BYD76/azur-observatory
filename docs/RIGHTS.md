@@ -46,17 +46,17 @@
 
 **公開コード**　[アルゴリズムのソースコード](../src/)と[テスト](../test/)には [MIT ライセンス](../LICENSE)が適用されます。複製・配布の際は著作権表示と許諾表示を残してください。
 
-**桌面应用**　[0.1.0.2 Beta](https://github.com/BYD76/azur-observatory/releases/tag/v0.1.0.2-Beta) 按[公开桌面版许可](LICENSE-public.txt)分发。个人可在自己的设备上免费安装、运行、更新和备份，限非商业用途。完整应用和插图不适用本仓库的 MIT 许可。对于作者有权许可且未另行授权的程序部分，商业利用、转售、重新打包与再分发需另获许可。分享请用发布页链接。
+**桌面应用**　[0.1.0.3 Beta](https://github.com/BYD76/azur-observatory/releases/tag/v0.1.0.3-Beta) 按[公开桌面版许可](LICENSE-public.txt)分发。个人可在自己的设备上免费安装、运行、更新和备份，限非商业用途。完整应用和插图不适用本仓库的 MIT 许可。对于作者有权许可且未另行授权的程序部分，商业利用、转售、重新打包与再分发需另获许可。分享请用发布页链接。
 
-**デスクトップアプリ**　[0.1.0.2 Beta](https://github.com/BYD76/azur-observatory/releases/tag/v0.1.0.2-Beta) には[デスクトップ公開版の利用条件](LICENSE-public.txt)が適用されます。個人で非営利目的に限り、自分の端末で無料でインストール、実行、更新、バックアップができます。アプリ全体やイラストには、このリポジトリの MIT ライセンスは適用されません。作者が許諾できるプログラムのうち別途許諾されていない部分の営利利用、転売、再パッケージ化、再配布には別途許可が必要です。紹介にはリリースページのリンクをご利用ください。
+**デスクトップアプリ**　[0.1.0.3 Beta](https://github.com/BYD76/azur-observatory/releases/tag/v0.1.0.3-Beta) には[デスクトップ公開版の利用条件](LICENSE-public.txt)が適用されます。個人で非営利目的に限り、自分の端末で無料でインストール、実行、更新、バックアップができます。アプリ全体やイラストには、このリポジトリの MIT ライセンスは適用されません。作者が許諾できるプログラムのうち別途許諾されていない部分の営利利用、転売、再パッケージ化、再配布には別途許可が必要です。紹介にはリリースページのリンクをご利用ください。
 
 **第三方内容**　库、字体、OCR 引擎、模型和语言数据各有许可，见程序目录中的 `resources/notices` 和组件随附文件。公告、图鉴、攻略和网站图片归各自权利人所有。[来源链接](SOURCES.md#references)供核对，未授予转载权。
 
 **第三者のコンテンツ**　ライブラリ、フォント、OCR エンジン、モデル、言語データにはそれぞれのライセンスが適用されます。アプリ内の `resources/notices` と各コンポーネントの同梱文書をご確認ください。お知らせ、図鑑、攻略記事、ウェブサイトの画像の権利は各権利者に帰属します。[出典へのリンク](SOURCES.md#references)は確認用であり、転載を許諾するものではありません。
 
-[下载 0.1.0.2 Beta 随附的 FFmpeg 和 GEOS 源码](https://github.com/BYD76/azur-observatory/releases/download/v0.1.0.2-Beta/AzurObservatory-Sources-Electron45.6.1-GEOS3.14.1.zip)。如需[已撤回的 1.0.0](RELEASE-1.0.0.md) 对应的组件源码，可在 [Issues](https://github.com/BYD76/azur-observatory/issues) 注明版本和文件名，无需提供个人资料。个人使用限制不影响第三方许可及适用法律赋予的权利，详见随包的 `LICENSE.txt` 与 `THIRD-PARTY-NOTICES.md`。
+[下载 0.1.0.3 Beta 随附的 FFmpeg 和 GEOS 源码](https://github.com/BYD76/azur-observatory/releases/download/v0.1.0.3-Beta/AzurObservatory-Sources-Electron45.6.1-GEOS3.14.1.zip)。如需[已撤回的 1.0.0](RELEASE-1.0.0.md) 对应的组件源码，可在 [Issues](https://github.com/BYD76/azur-observatory/issues) 注明版本和文件名，无需提供个人资料。个人使用限制不影响第三方许可及适用法律赋予的权利，详见随包的 `LICENSE.txt` 与 `THIRD-PARTY-NOTICES.md`。
 
-[0.1.0.2 Beta に対応する FFmpeg と GEOS のソースコード](https://github.com/BYD76/azur-observatory/releases/download/v0.1.0.2-Beta/AzurObservatory-Sources-Electron45.6.1-GEOS3.14.1.zip)をダウンロードできます。[配布停止中の 1.0.0](RELEASE-1.0.0.md) に対応するソースコードが必要な場合は、[Issues](https://github.com/BYD76/azur-observatory/issues) にバージョンとファイル名をお知らせください。個人情報は不要です。個人利用の条件は、第三者のライセンスや適用法に基づく権利を制限しません。同梱の `LICENSE.txt` と `THIRD-PARTY-NOTICES.md` をご確認ください。
+[0.1.0.3 Beta に対応する FFmpeg と GEOS のソースコード](https://github.com/BYD76/azur-observatory/releases/download/v0.1.0.3-Beta/AzurObservatory-Sources-Electron45.6.1-GEOS3.14.1.zip)をダウンロードできます。[配布停止中の 1.0.0](RELEASE-1.0.0.md) に対応するソースコードが必要な場合は、[Issues](https://github.com/BYD76/azur-observatory/issues) にバージョンとファイル名をお知らせください。個人情報は不要です。個人利用の条件は、第三者のライセンスや適用法に基づく権利を制限しません。同梱の `LICENSE.txt` と `THIRD-PARTY-NOTICES.md` をご確認ください。
 
 <a name="risk"></a>
 
