@@ -1,3 +1,3 @@
-**1.0.0 已撤下，暂无正式版。** 暂不建议下载。已安装用户请先[停用采集](GUIDE.md#start)，[另存备份](GUIDE.md#backup)后从托盘退出，暂缓恢复。
+[0.1.0.2 Beta 使用指南](GUIDE.md) · [下载公开版](https://github.com/BYD76/azur-observatory/releases/tag/v0.1.0.2-Beta) · [从旧版备份与迁移](GUIDE.md#backup)
 
-**1.0.0 の配布を停止しました。現在、正式版の配布はありません。** ダウンロードはお控えください。導入済みの方は[読み取りの停止と終了](GUIDE.md#start)、[バックアップの保管](GUIDE.md#backup)をご確認ください。復元は修正版の公開までお待ちください。
+[0.1.0.2 Beta の使い方](GUIDE.md) · [公開版のダウンロード](https://github.com/BYD76/azur-observatory/releases/tag/v0.1.0.2-Beta) · [旧版からのバックアップと移行](GUIDE.md#backup)
