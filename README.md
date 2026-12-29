@@ -20,7 +20,9 @@
 
 ## 下载 · ダウンロード
 
-**[0.1.0.3 Beta](https://github.com/BYD76/azur-observatory/releases/tag/v0.1.0.3-Beta) · Windows x64**　[历次下载 · 旧版と更新履歴](#versions)　[SHA-256](https://github.com/BYD76/azur-observatory/releases/download/v0.1.0.3-Beta/SHA256SUMS.txt)
+**[0.1.0.3 Beta](https://github.com/BYD76/azur-observatory/releases/tag/v0.1.0.3-Beta) · Windows x64**
+
+[历次下载 · 旧版と更新履歴](#versions)　[SHA-256](https://github.com/BYD76/azur-observatory/releases/download/v0.1.0.3-Beta/SHA256SUMS.txt)
 
 个人免费使用。第一次用建议选安装版。想直接打开就选便携版，下载一个 EXE 即可。中日文包功能相同，只是默认语言不同。
 
@@ -171,15 +173,15 @@ PCの買い替えや更新の前に、**「データ → バックアップを�
 <details>
 <summary><strong>全部可下载版本与校验文件 · 過去のバージョンと照合用ファイル</strong></summary>
 
-按日本时间从新到旧排列。点击版本号看更新内容。**用新版打开过档案后，请勿降级。**
+按日本时间从新到旧排列。点击版本号看更新内容，旧版不分语言包。**用新版打开过档案后，请勿降级。**
 
-日本時間の新しい順です。バージョン番号から変更点を確認できます。**新しい版で履歴を開いた後は旧版に戻さないでください。**
+日本時間の新しい順です。バージョン番号から変更点を確認できます。旧版のファイルは両言語共通です。**新しい版で履歴を開いた後は旧版に戻さないでください。**
 
-| 版本 · バージョン | 安装版 · インストール版 | 便携版 · ポータブル版 | SHA-256 |
-| :--- | :--- | :--- | :--- |
-| **[0.1.0.3 Beta](https://github.com/BYD76/azur-observatory/releases/tag/v0.1.0.3-Beta)**<br>2026-12-29 01:12 | [简体中文](https://github.com/BYD76/azur-observatory/releases/download/v0.1.0.3-Beta/AzurObservatory-0.1.0.3-Beta-x64.exe) · [日本語](https://github.com/BYD76/azur-observatory/releases/download/v0.1.0.3-Beta/AzurObservatory-0.1.0.3-Beta-ja-x64.exe) | [简体中文](https://github.com/BYD76/azur-observatory/releases/download/v0.1.0.3-Beta/AzurObservatory-0.1.0.3-Beta-portable.exe) · [日本語](https://github.com/BYD76/azur-observatory/releases/download/v0.1.0.3-Beta/AzurObservatory-0.1.0.3-Beta-ja-portable.exe) | [校验 / 照合](https://github.com/BYD76/azur-observatory/releases/download/v0.1.0.3-Beta/SHA256SUMS.txt) |
-| [0.1.0.2 Beta](https://github.com/BYD76/azur-observatory/releases/tag/v0.1.0.2-Beta)<br>2026-12-28 23:25 | [下载 / ダウンロード](https://github.com/BYD76/azur-observatory/releases/download/v0.1.0.2-Beta/AzurObservatory-0.1.0.2-Beta-x64.exe) | [下载 / ダウンロード](https://github.com/BYD76/azur-observatory/releases/download/v0.1.0.2-Beta/AzurObservatory-0.1.0.2-Beta-portable.exe) | [校验 / 照合](https://github.com/BYD76/azur-observatory/releases/download/v0.1.0.2-Beta/SHA256SUMS.txt) |
-| [0.0.9.8 Beta](https://github.com/BYD76/azur-observatory/releases/tag/v0.9.8)<br>2026-12-28 03:36 | [下载 / ダウンロード](https://github.com/BYD76/azur-observatory/releases/download/v0.9.8/AzurObservatory-0.9.8-x64.exe) | [下载 / ダウンロード](https://github.com/BYD76/azur-observatory/releases/download/v0.9.8/AzurObservatory-0.9.8-portable.exe) | [校验 / 照合](https://github.com/BYD76/azur-observatory/releases/download/v0.9.8/SHA256SUMS.txt) |
+| 版本 · Ver. | 下载 · ダウンロード |
+| :--- | :--- |
+| **[0.1.0.3 Beta](https://github.com/BYD76/azur-observatory/releases/tag/v0.1.0.3-Beta)**<br>2026-12-29<br>01:12 JST<br>[SHA-256](https://github.com/BYD76/azur-observatory/releases/download/v0.1.0.3-Beta/SHA256SUMS.txt) | [简中安装版](https://github.com/BYD76/azur-observatory/releases/download/v0.1.0.3-Beta/AzurObservatory-0.1.0.3-Beta-x64.exe)<br>[简中便携版](https://github.com/BYD76/azur-observatory/releases/download/v0.1.0.3-Beta/AzurObservatory-0.1.0.3-Beta-portable.exe)<br>[インストール版](https://github.com/BYD76/azur-observatory/releases/download/v0.1.0.3-Beta/AzurObservatory-0.1.0.3-Beta-ja-x64.exe)<br>[ポータブル版](https://github.com/BYD76/azur-observatory/releases/download/v0.1.0.3-Beta/AzurObservatory-0.1.0.3-Beta-ja-portable.exe) |
+| [0.1.0.2 Beta](https://github.com/BYD76/azur-observatory/releases/tag/v0.1.0.2-Beta)<br>2026-12-28<br>23:25 JST<br>[SHA-256](https://github.com/BYD76/azur-observatory/releases/download/v0.1.0.2-Beta/SHA256SUMS.txt) | [安装版](https://github.com/BYD76/azur-observatory/releases/download/v0.1.0.2-Beta/AzurObservatory-0.1.0.2-Beta-x64.exe) · [便携版](https://github.com/BYD76/azur-observatory/releases/download/v0.1.0.2-Beta/AzurObservatory-0.1.0.2-Beta-portable.exe)<br>[インストール版](https://github.com/BYD76/azur-observatory/releases/download/v0.1.0.2-Beta/AzurObservatory-0.1.0.2-Beta-x64.exe)<br>[ポータブル版](https://github.com/BYD76/azur-observatory/releases/download/v0.1.0.2-Beta/AzurObservatory-0.1.0.2-Beta-portable.exe) |
+| [0.0.9.8 Beta](https://github.com/BYD76/azur-observatory/releases/tag/v0.9.8)<br>2026-12-28<br>03:36 JST<br>[SHA-256](https://github.com/BYD76/azur-observatory/releases/download/v0.9.8/SHA256SUMS.txt) | [安装版](https://github.com/BYD76/azur-observatory/releases/download/v0.9.8/AzurObservatory-0.9.8-x64.exe) · [便携版](https://github.com/BYD76/azur-observatory/releases/download/v0.9.8/AzurObservatory-0.9.8-portable.exe)<br>[インストール版](https://github.com/BYD76/azur-observatory/releases/download/v0.9.8/AzurObservatory-0.9.8-x64.exe)<br>[ポータブル版](https://github.com/BYD76/azur-observatory/releases/download/v0.9.8/AzurObservatory-0.9.8-portable.exe) |
 
 [所有发布记录 · リリース一覧](https://github.com/BYD76/azur-observatory/releases) · [从旧版迁移 · 旧版からの移行](https://github.com/BYD76/azur-observatory/blob/v0.1.0.3-Beta/docs/GUIDE.md#backup)
 
