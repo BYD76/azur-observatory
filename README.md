@@ -12,30 +12,43 @@
 
 『アズールプロミリア』日本版で自分用に作った非公式ツールです。観測履歴の集計や天井・予算の計算は自動で、ガチャを引くのはご自身で。
 
-*1.0.6 公开版离线截图，使用虚构档案，未加载联网头像与公告。*
+*上图为 1.0.7 公开版首页。截图使用虚构档案，离线时未加载联网头像与公告。*
 
-*公開版 1.0.6 の画面例です。架空のデータを使い、オフラインで外部の顔画像とお知らせを読み込まずに撮影しました。*
+*上の画像は公開版 1.0.7 のホームです。架空のデータを使い、オフラインで外部の顔画像とお知らせを読み込まずに撮影しました。*
 
 <a name="downloads"></a>
 
 ## 下载 · ダウンロード
 
-**[1.0.6 正式版](https://github.com/BYD76/azur-observatory/releases/tag/v1.0.6) · Windows x64**
+**[1.0.7 正式版](https://github.com/BYD76/azur-observatory/releases/tag/v1.0.7) · Windows x64**
 
-[历次下载 · 旧版と更新履歴](#versions)　[SHA-256](https://github.com/BYD76/azur-observatory/releases/download/v1.0.6/SHA256SUMS.txt)
+[历次下载 · 旧版と更新履歴](#versions)　[SHA-256](https://github.com/BYD76/azur-observatory/releases/download/v1.0.7/SHA256SUMS.txt)
+
+### 从 1.0.6 直接更新 · 1.0.6 からアプリ内で更新
+
+先保存计划，在「数据」点「导出备份（JSON）」。保持观测所打开，到 **设置 → 软件更新** 点「检查更新」。看到 1.0.7 后点 **「下载更新」**。如果已经提示有新版，直接下载即可。
+
+計画を保存し、「データ → バックアップを書き出す（JSON）」でバックアップを取ります。アプリを開いたまま **「設定 → アプリの更新」** で「更新を確認」を押します。1.0.7 が表示されたら **「ダウンロード」** を押します。すでに表示されていれば、そのままダウンロードできます。
+
+- **安装版**　校验完成后点「安装并重启」，在确认窗口再点一次「安装并重启」。观测所会自行退出、安装并重新打开。
+- **インストール版**　検証後に「インストールして再起動」を押し、確認画面で「更新して再起動」を選びます。アプリが自動で終了し、更新後に再起動します。
+- **便携版需手动切换**　校验完成后点「打开文件夹」。在托盘里选「退出观测所」，再把新的 EXE 放到常用位置，双击启动。
+- **ポータブル版は手動で切り替え**　検証後に「フォルダーを開く」を押します。タスクトレイで「終了」を選び、新しい EXE を使いたい場所に移して起動します。
+
+### 手动下载 · 手動ダウンロード
 
 个人免费使用。第一次用建议选安装版。想直接打开就选便携版，下载一个 EXE 即可。中日文包功能相同，只是默认语言不同。
 
 個人向けの無料ツールです。初めてならインストール版がおすすめです。ポータブル版は EXE ファイル1つで起動できます。日本語版と中国語版は初期言語だけが異なります。
 
-- **[简体中文 · 安装版](https://github.com/BYD76/azur-observatory/releases/download/v1.0.6/AzurObservatory-1.0.6-x64.exe)**
-- [简体中文 · 便携版](https://github.com/BYD76/azur-observatory/releases/download/v1.0.6/AzurObservatory-1.0.6-portable.exe)
-- **[日本語 · インストール版](https://github.com/BYD76/azur-observatory/releases/download/v1.0.6/AzurObservatory-1.0.6-ja-x64.exe)**
-- [日本語 · ポータブル版](https://github.com/BYD76/azur-observatory/releases/download/v1.0.6/AzurObservatory-1.0.6-ja-portable.exe)
+- **[简体中文 · 安装版](https://github.com/BYD76/azur-observatory/releases/download/v1.0.7/AzurObservatory-1.0.7-x64.exe)**
+- [简体中文 · 便携版](https://github.com/BYD76/azur-observatory/releases/download/v1.0.7/AzurObservatory-1.0.7-portable.exe)
+- **[日本語 · インストール版](https://github.com/BYD76/azur-observatory/releases/download/v1.0.7/AzurObservatory-1.0.7-ja-x64.exe)**
+- [日本語 · ポータブル版](https://github.com/BYD76/azur-observatory/releases/download/v1.0.7/AzurObservatory-1.0.7-ja-portable.exe)
 
-**从公开版 0.1.x Beta 升级？** 请先[导出 JSON 备份](https://github.com/BYD76/azur-observatory/blob/v1.0.6/docs/GUIDE.md#backup)，从托盘退出，再手动安装一次正式版。EXE 没有 Windows 代码签名。
+**从公开版 0.1.x Beta 升级？** 请先[导出 JSON 备份](https://github.com/BYD76/azur-observatory/blob/v1.0.7/docs/GUIDE.md#backup)，从托盘退出，再手动安装一次正式版。EXE 没有 Windows 代码签名。
 
-**公開 0.1.x Beta 版をお使いの方へ**　[JSON でバックアップ](https://github.com/BYD76/azur-observatory/blob/v1.0.6/docs/GUIDE.md#backup)してからトレイで終了し、初回のみ正式版を手動でインストールしてください。EXE に Windows のコード署名はありません。
+**公開 0.1.x Beta 版をお使いの方へ**　[JSON でバックアップ](https://github.com/BYD76/azur-observatory/blob/v1.0.7/docs/GUIDE.md#backup)してからトレイで終了し、初回のみ正式版を手動でインストールしてください。EXE に Windows のコード署名はありません。
 
 <br>
 
@@ -44,9 +57,9 @@
 ## 第一次采集 · はじめての履歴読み取り
 
 > [!WARNING]
-> **采集可能导致封号。** 单次和持续采集都会模拟键鼠，可能误操作。不想让软件操作游戏，可以[手动导入](https://github.com/BYD76/azur-observatory/blob/v1.0.6/docs/GUIDE.md#import)。
+> **采集可能导致封号。** 单次和持续采集都会模拟键鼠，可能误操作。不想让软件操作游戏，可以[手动导入](https://github.com/BYD76/azur-observatory/blob/v1.0.7/docs/GUIDE.md#import)。
 >
-> **アカウント停止のおそれがあります。** 単発でも自動でも、キーボードとマウスを操作するため、誤操作の可能性があります。[画像やファイルを手動で取り込む](https://github.com/BYD76/azur-observatory/blob/v1.0.6/docs/GUIDE.md#import)こともできます。
+> **アカウント停止のおそれがあります。** 単発でも自動でも、キーボードとマウスを操作するため、誤操作の可能性があります。[画像やファイルを手動で取り込む](https://github.com/BYD76/azur-observatory/blob/v1.0.7/docs/GUIDE.md#import)こともできます。
 
 ### 1. 准备游戏 · ゲームを準備する
 
@@ -90,17 +103,21 @@ Windows の完了通知が届いたら、ホームの **チケットの枚数** 
 
 <a name="results"></a>
 
-## 上次出金后，又抽了多少？ · 前の ★5 から何回引いた？
+## 这个五星花了几抽？ · 今回の ★5 まで何回かかった？
 
-打开 **分析**，选「限定角色 → 和理论相比」。右边每根金色横条代表一次出金，最近的一次排在最上面。
+打开 **分析**，选「限定角色」。从 1.0.7 起，右边的金色横条和数字都表示这次出金花了几抽，最近的一次排在最上面。
 
-**「分析」** で限定キャラを選び、「理論値と比較」を押します。右の金色のバーは新しい順なので、まず一番上を見てください。
+**「分析」** で限定キャラを選びます。1.0.7 からは、右の金色のバーと数字で ★5 を引くまでにかかった回数が分かります。一番上が直近の ★5 です。
 
-![分析页，限定角色第166抽出了五星，之后又抽了10次。限定キャラは166回目に★5を獲得し、その後10回引いています。](docs/images/analysis.png)
+![分析页，限定角色最近一次出金花了 73 抽，目前已垫 10 抽。限定キャラは直近の ★5 まで 73 回、その後 10 回引いています。](docs/images/analysis.png)
 
-上期共抽了 **176 抽**，最后一次出金在第 **166 抽**。所以这期一抽没动，左上角也有 **10 抽** 进度，最多再 **80 抽** 到保底。
+**为什么是 73 抽？** 上期第 93 抽和第 166 抽出了五星。从第 94 抽数到第 166 抽，正好 **73 抽**。最早那条写着「至少 12 抽」，因为还不知道开始记录前垫了几抽。
 
-前回は **176回** 引き、最後の ★5 は **166回目**。差の **10回** が引き継がれるので、今回はまだ引いていなくても、天井まであと **最大80回** です。
+**なぜ 73 回？** 前回の開催中、93 回目と 166 回目に ★5 が出ました。94 回目から 166 回目までで **73 回** です。最初の記録より前に何回引いたか分からないため、一番古い ★5 には「12回以上」と表示されます。
+
+**左上角的 10 抽是哪来的？** 上期共抽了 176 抽，最后一次出金后又抽了 **10 抽**。这 10 抽跟着保底带到本期，所以这期还没抽，最多再 **80 抽** 就能出五星。
+
+**左上の 10 回はどこから？** 前回は合計 176 回引いたので、最後の ★5 の後に引いた **10 回** が今回に引き継がれます。今回はまだ引いていなくても、天井まであと **最大 80 回** です。
 
 左下角的 **349 抽、7 个五星** 算上了所有卡池。欧非总评只看四个常规池中起止明确的区间，新手池保底不同，只计入总数。
 
@@ -143,9 +160,9 @@ PCの買い替えや更新の前に、**「データ → バックアップを�
 <details>
 <summary><strong>采集没反应、手动导入和恢复备份 · 読み取りに困ったとき、手動取り込みと復元</strong></summary>
 
-**没开始翻页？** 检查游戏是否全屏、无边框或最大化，改回普通窗口后重试。[窗口与停止操作](https://github.com/BYD76/azur-observatory/blob/v1.0.6/docs/GUIDE.md#capture)
+**没开始翻页？** 检查游戏是否全屏、无边框或最大化，改回普通窗口后重试。[窗口与停止操作](https://github.com/BYD76/azur-observatory/blob/v1.0.7/docs/GUIDE.md#capture)
 
-**ページが進まないとき** はフルスクリーン、ボーダーレス、最大化を解除して、通常のウィンドウでやり直してください。[画面の準備と停止方法](https://github.com/BYD76/azur-observatory/blob/v1.0.6/docs/GUIDE.md#capture)
+**ページが進まないとき** はフルスクリーン、ボーダーレス、最大化を解除して、通常のウィンドウでやり直してください。[画面の準備と停止方法](https://github.com/BYD76/azur-observatory/blob/v1.0.7/docs/GUIDE.md#capture)
 
 **手动导入**　打开「数据 → 导入记录」，选截图、文本或 CSV。预览时核对卡池、名称、时间和重复项，确认无误再导入。
 
@@ -155,9 +172,9 @@ PCの買い替えや更新の前に、**「データ → バックアップを�
 
 画面の読み取りと F8 は日本版専用です。中国本土版の画像の取り込みは試験中のため非推奨です。日本版の履歴とは混ぜないでください。
 
-**恢复备份**　先另存当前档案，再从「数据 → 从备份恢复」选择 JSON。恢复会替换当前档案，别用旧版打开已升级的档案。[备份与更新](https://github.com/BYD76/azur-observatory/blob/v1.0.6/docs/GUIDE.md#backup)
+**恢复备份**　先另存当前档案，再从「数据 → 从备份恢复」选择 JSON。恢复会替换当前档案，别用旧版打开已升级的档案。[备份与更新](https://github.com/BYD76/azur-observatory/blob/v1.0.7/docs/GUIDE.md#backup)
 
-**復元**　今の履歴を別に保存してから「データ → バックアップから復元」で JSON を選びます。現在の履歴は置き換わります。移行済みのデータを旧版で開かないでください。[バックアップと更新](https://github.com/BYD76/azur-observatory/blob/v1.0.6/docs/GUIDE.md#backup)
+**復元**　今の履歴を別に保存してから「データ → バックアップから復元」で JSON を選びます。現在の履歴は置き換わります。移行済みのデータを旧版で開かないでください。[バックアップと更新](https://github.com/BYD76/azur-observatory/blob/v1.0.7/docs/GUIDE.md#backup)
 
 </details>
 
@@ -168,7 +185,7 @@ PCの買い替えや更新の前に、**「データ → バックアップを�
 
 「絆心の観測」で60回連続で ★5 が出なかった場合、61回目に出る確率は **3.20%**。その後も外れるたびに確率が上がるため、次の10回で少なくとも1つ出る確率は約 **73.36%** です。
 
-[计算过程 · 計算の仕組み](https://github.com/BYD76/azur-observatory/blob/v1.0.6/docs/ALGORITHM.md#anima) · [运行示例 · サンプルの実行](https://github.com/BYD76/azur-observatory/blob/v1.0.6/docs/ALGORITHM.md#run) · [统计口径 · 集計方法](https://github.com/BYD76/azur-observatory/blob/v1.0.6/docs/SOURCES.md#luck)
+[计算过程 · 計算の仕組み](https://github.com/BYD76/azur-observatory/blob/v1.0.7/docs/ALGORITHM.md#anima) · [运行示例 · サンプルの実行](https://github.com/BYD76/azur-observatory/blob/v1.0.7/docs/ALGORITHM.md#run) · [统计口径 · 集計方法](https://github.com/BYD76/azur-observatory/blob/v1.0.7/docs/SOURCES.md#luck)
 
 </details>
 
@@ -183,12 +200,13 @@ PCの買い替えや更新の前に、**「データ → バックアップを�
 
 | 版本 · Ver. | 下载 · ダウンロード |
 | :--- | :--- |
-| **[1.0.6 正式版](https://github.com/BYD76/azur-observatory/releases/tag/v1.0.6)**<br>2026-12-29 JST<br>[SHA-256](https://github.com/BYD76/azur-observatory/releases/download/v1.0.6/SHA256SUMS.txt) | [简中安装版](https://github.com/BYD76/azur-observatory/releases/download/v1.0.6/AzurObservatory-1.0.6-x64.exe)<br>[简中便携版](https://github.com/BYD76/azur-observatory/releases/download/v1.0.6/AzurObservatory-1.0.6-portable.exe)<br>[インストール版](https://github.com/BYD76/azur-observatory/releases/download/v1.0.6/AzurObservatory-1.0.6-ja-x64.exe)<br>[ポータブル版](https://github.com/BYD76/azur-observatory/releases/download/v1.0.6/AzurObservatory-1.0.6-ja-portable.exe) |
+| **[1.0.7 正式版](https://github.com/BYD76/azur-observatory/releases/tag/v1.0.7)**<br>2026-12-30 JST<br>[SHA-256](https://github.com/BYD76/azur-observatory/releases/download/v1.0.7/SHA256SUMS.txt) | [简中安装版](https://github.com/BYD76/azur-observatory/releases/download/v1.0.7/AzurObservatory-1.0.7-x64.exe)<br>[简中便携版](https://github.com/BYD76/azur-observatory/releases/download/v1.0.7/AzurObservatory-1.0.7-portable.exe)<br>[インストール版](https://github.com/BYD76/azur-observatory/releases/download/v1.0.7/AzurObservatory-1.0.7-ja-x64.exe)<br>[ポータブル版](https://github.com/BYD76/azur-observatory/releases/download/v1.0.7/AzurObservatory-1.0.7-ja-portable.exe) |
+| [1.0.6 正式版](https://github.com/BYD76/azur-observatory/releases/tag/v1.0.6)<br>2026-12-29 JST<br>[SHA-256](https://github.com/BYD76/azur-observatory/releases/download/v1.0.6/SHA256SUMS.txt) | [简中安装版](https://github.com/BYD76/azur-observatory/releases/download/v1.0.6/AzurObservatory-1.0.6-x64.exe)<br>[简中便携版](https://github.com/BYD76/azur-observatory/releases/download/v1.0.6/AzurObservatory-1.0.6-portable.exe)<br>[インストール版](https://github.com/BYD76/azur-observatory/releases/download/v1.0.6/AzurObservatory-1.0.6-ja-x64.exe)<br>[ポータブル版](https://github.com/BYD76/azur-observatory/releases/download/v1.0.6/AzurObservatory-1.0.6-ja-portable.exe) |
 | [0.1.0.3 Beta](https://github.com/BYD76/azur-observatory/releases/tag/v0.1.0.3-Beta)<br>2026-12-29<br>01:12 JST<br>[SHA-256](https://github.com/BYD76/azur-observatory/releases/download/v0.1.0.3-Beta/SHA256SUMS.txt) | [简中安装版](https://github.com/BYD76/azur-observatory/releases/download/v0.1.0.3-Beta/AzurObservatory-0.1.0.3-Beta-x64.exe)<br>[简中便携版](https://github.com/BYD76/azur-observatory/releases/download/v0.1.0.3-Beta/AzurObservatory-0.1.0.3-Beta-portable.exe)<br>[インストール版](https://github.com/BYD76/azur-observatory/releases/download/v0.1.0.3-Beta/AzurObservatory-0.1.0.3-Beta-ja-x64.exe)<br>[ポータブル版](https://github.com/BYD76/azur-observatory/releases/download/v0.1.0.3-Beta/AzurObservatory-0.1.0.3-Beta-ja-portable.exe) |
 | [0.1.0.2 Beta](https://github.com/BYD76/azur-observatory/releases/tag/v0.1.0.2-Beta)<br>2026-12-28<br>23:25 JST<br>[SHA-256](https://github.com/BYD76/azur-observatory/releases/download/v0.1.0.2-Beta/SHA256SUMS.txt) | [安装版](https://github.com/BYD76/azur-observatory/releases/download/v0.1.0.2-Beta/AzurObservatory-0.1.0.2-Beta-x64.exe) · [便携版](https://github.com/BYD76/azur-observatory/releases/download/v0.1.0.2-Beta/AzurObservatory-0.1.0.2-Beta-portable.exe)<br>[インストール版](https://github.com/BYD76/azur-observatory/releases/download/v0.1.0.2-Beta/AzurObservatory-0.1.0.2-Beta-x64.exe)<br>[ポータブル版](https://github.com/BYD76/azur-observatory/releases/download/v0.1.0.2-Beta/AzurObservatory-0.1.0.2-Beta-portable.exe) |
 | [0.0.9.8 Beta](https://github.com/BYD76/azur-observatory/releases/tag/v0.9.8)<br>2026-12-28<br>03:36 JST<br>[SHA-256](https://github.com/BYD76/azur-observatory/releases/download/v0.9.8/SHA256SUMS.txt) | [安装版](https://github.com/BYD76/azur-observatory/releases/download/v0.9.8/AzurObservatory-0.9.8-x64.exe) · [便携版](https://github.com/BYD76/azur-observatory/releases/download/v0.9.8/AzurObservatory-0.9.8-portable.exe)<br>[インストール版](https://github.com/BYD76/azur-observatory/releases/download/v0.9.8/AzurObservatory-0.9.8-x64.exe)<br>[ポータブル版](https://github.com/BYD76/azur-observatory/releases/download/v0.9.8/AzurObservatory-0.9.8-portable.exe) |
 
-[所有发布记录 · リリース一覧](https://github.com/BYD76/azur-observatory/releases) · [从旧版迁移 · 旧版からの移行](https://github.com/BYD76/azur-observatory/blob/v1.0.6/docs/GUIDE.md#backup)
+[所有发布记录 · リリース一覧](https://github.com/BYD76/azur-observatory/releases) · [从旧版迁移 · 旧版からの移行](https://github.com/BYD76/azur-observatory/blob/v1.0.7/docs/GUIDE.md#backup)
 
 </details>
 
@@ -199,17 +217,17 @@ PCの買い替えや更新の前に、**「データ → バックアップを�
 
 履歴と画像は PC 上で処理します。利用条件への同意後、お知らせ・図鑑・攻略情報を取得し、既定では GitHub で更新を確認します。接続先には IP アドレスなどの通信情報が伝わります。
 
-[MIT 许可](LICENSE)只适用于公开的算法和测试。桌面应用按[随包许可](https://github.com/BYD76/azur-observatory/blob/v1.0.6/docs/RIGHTS.md#license)供个人免费、非商业使用。项目含 AI 辅助创作及二创，原作相关权利归黄鸡公司及相应权利人所有。
+[MIT 许可](LICENSE)只适用于公开的算法和测试。桌面应用按[随包许可](https://github.com/BYD76/azur-observatory/blob/v1.0.7/docs/RIGHTS.md#license)供个人免费、非商业使用。项目含 AI 辅助创作及二创，原作相关权利归黄鸡公司及相应权利人所有。
 
-[MIT ライセンス](LICENSE)の対象は公開した計算コードとテストのみです。アプリは[同梱の利用条件](https://github.com/BYD76/azur-observatory/blob/v1.0.6/docs/RIGHTS.md#license)に従い、個人で非営利目的に限り無料で利用できます。AI を活用した作品や二次創作を含み、原作の権利は Manjuu および各権利者に帰属します。
+[MIT ライセンス](LICENSE)の対象は公開した計算コードとテストのみです。アプリは[同梱の利用条件](https://github.com/BYD76/azur-observatory/blob/v1.0.7/docs/RIGHTS.md#license)に従い、個人で非営利目的に限り無料で利用できます。AI を活用した作品や二次創作を含み、原作の権利は Manjuu および各権利者に帰属します。
 
-[数据来源 · データの出典](https://github.com/BYD76/azur-observatory/blob/v1.0.6/docs/SOURCES.md#data) · [美术与版权 · 画像と権利](https://github.com/BYD76/azur-observatory/blob/v1.0.6/docs/RIGHTS.md#art)
+[数据来源 · データの出典](https://github.com/BYD76/azur-observatory/blob/v1.0.7/docs/SOURCES.md#data) · [美术与版权 · 画像と権利](https://github.com/BYD76/azur-observatory/blob/v1.0.7/docs/RIGHTS.md#art)
 
 </details>
 
 <br>
 
-**白叶Lucet**　[使用指南 · 使い方](https://github.com/BYD76/azur-observatory/blob/v1.0.6/docs/GUIDE.md)　[常见问题 · よくある質問](https://github.com/BYD76/azur-observatory/blob/v1.0.6/docs/GUIDE.md#faq)　[反馈问题 · 不具合の報告](https://github.com/BYD76/azur-observatory/issues)
+**白叶Lucet**　[使用指南 · 使い方](https://github.com/BYD76/azur-observatory/blob/v1.0.7/docs/GUIDE.md)　[常见问题 · よくある質問](https://github.com/BYD76/azur-observatory/blob/v1.0.7/docs/GUIDE.md#faq)　[反馈问题 · 不具合の報告](https://github.com/BYD76/azur-observatory/issues)
 
 反馈时请用虚构数据，别公开 UID、真实履历或备份。
 
