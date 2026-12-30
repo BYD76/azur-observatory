@@ -1,10 +1,10 @@
-## 0.0.9.8 Beta · 早期公开测试版 / 早期公開テスト版
+## 0.9.8 Beta · 早期公开测试版 / 早期公開テスト版
 
 开发 / 制作　**[白叶](https://github.com/BYD76)**　·　[BYD76/azur-observatory](https://github.com/BYD76/azur-observatory)　·　[本版许可 / 利用条件](https://github.com/BYD76/azur-observatory/blob/v0.9.8/docs/LICENSE-public.txt)
 
-> 为统一版本列表，原 0.9.8 现显示为 **0.0.9.8 Beta**。程序和下载文件没有变化，Git 标签、文件名和软件内仍显示 0.9.8。已安装的用户无需重新下载。
+> **历史测试版。** 仅供查阅，安装请使用[最新正式版](https://github.com/BYD76/azur-observatory/releases/latest)。
 >
-> バージョン一覧の表記を統一し、旧 0.9.8 を **0.0.9.8 Beta** と表示しています。配布ファイルに変更はなく、Git タグ、ファイル名、アプリ内の表記は 0.9.8 のままです。再ダウンロードは不要です。
+> **過去のテスト版です。** 新しくインストールする場合は[最新の正式版](https://github.com/BYD76/azur-observatory/releases/latest)をご利用ください。
 
 Windows x64 · 《蓝色星原：旅谣》日服 / 『アズールプロミリア』日本版
 

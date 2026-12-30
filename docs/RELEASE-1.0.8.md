@@ -2,9 +2,9 @@
 
 开发 / 制作　**[白叶](https://github.com/BYD76)**　·　[BYD76/azur-observatory](https://github.com/BYD76/azur-observatory)　·　[本版许可 / 利用条件](https://github.com/BYD76/azur-observatory/blob/v1.0.8/docs/LICENSE-public.txt)
 
-**Windows x64**　[简体中文安装版](https://github.com/BYD76/azur-observatory/releases/download/v1.0.8/AzurObservatory-1.0.8-x64.exe) · [简体中文便携版](https://github.com/BYD76/azur-observatory/releases/download/v1.0.8/AzurObservatory-1.0.8-portable.exe) · [SHA-256](https://github.com/BYD76/azur-observatory/releases/download/v1.0.8/SHA256SUMS.txt)
+**历史记录**　此版本已停止单独提供下载。改动已包含在 [1.0.9](https://github.com/BYD76/azur-observatory/releases/tag/v1.0.9)，新安装请使用[最新正式版](https://github.com/BYD76/azur-observatory/releases/latest)。
 
-**Windows x64**　[日本語インストール版](https://github.com/BYD76/azur-observatory/releases/download/v1.0.8/AzurObservatory-1.0.8-ja-x64.exe) · [日本語ポータブル版](https://github.com/BYD76/azur-observatory/releases/download/v1.0.8/AzurObservatory-1.0.8-ja-portable.exe) · [SHA-256](https://github.com/BYD76/azur-observatory/releases/download/v1.0.8/SHA256SUMS.txt)
+**更新履歴**　この版の単独配布は終了しました。変更内容は [1.0.9](https://github.com/BYD76/azur-observatory/releases/tag/v1.0.9) に含まれます。新規インストールには[最新の正式版](https://github.com/BYD76/azur-observatory/releases/latest)をご利用ください。
 
 这是非官方工具，供个人免费、非商业使用。可整理《蓝色星原：旅谣》日服一个账号的抽卡履历，查看保底进度和预算。下载一个 EXE 即可，安装版和便携版启动时都会请求管理员权限。EXE 没有 Windows 代码签名。[使用指南](https://github.com/BYD76/azur-observatory/blob/v1.0.8/docs/GUIDE.md) · [许可与隐私](https://github.com/BYD76/azur-observatory/blob/v1.0.8/docs/LICENSE-public.txt)
 
@@ -24,24 +24,11 @@
 
 変更は最初の ★5 の表示のみです。2 つ目以降は前の ★5 の次から数え、天井を引き継ぐ場合は次の期間も続けて数えます。読み取り、天井、運の評価の仕組みは従来どおりです。履歴を取り込み直す必要はありません。
 
-### 从 1.0.7 直接更新 · 1.0.7 からアプリ内で更新
+### 已安装此版本 · この版をお使いの方へ
 
-先保存计划，在「数据」点「导出备份（JSON）」。保持观测所打开，到 **设置 → 软件更新** 点「检查更新」。看到 1.0.8 后点 **「下载更新」**。如果已经提示有新版，直接下载即可。
+请先保存规划并导出 JSON 备份，再到「设置 → 软件更新」检查更新。
 
-計画を保存し、「データ → バックアップを書き出す（JSON）」でバックアップを取ります。アプリを開いたまま **「設定 → アプリの更新」** で「更新を確認」を押します。1.0.8 が表示されたら **「ダウンロード」** を押します。すでに表示されていれば、そのままダウンロードできます。
-
-- **安装版**　校验完成后点「安装并重启」，在确认窗口再点一次「安装并重启」。观测所会自行退出、安装并重新打开。
-- **インストール版**　検証後に「インストールして再起動」を押し、確認画面で「更新して再起動」を選びます。アプリが自動で終了し、更新後に再起動します。
-- **便携版需手动切换**　校验完成后点「打开文件夹」。在托盘里选「退出观测所」，再把新的 EXE 放到常用位置，双击启动。
-- **ポータブル版は手動で切り替え**　検証後に「フォルダーを開く」を押します。タスクトレイで「終了」を選び、新しい EXE を使いたい場所に移して起動します。
-
-**手动更新**　0.1.x Beta 首次转正式版需手动更新。先[导出 JSON 备份](https://github.com/BYD76/azur-observatory/blob/v1.0.8/docs/GUIDE.md#backup)，从托盘退出旧版，再运行安装包或换用新的便携版。迁移后请勿降级。
-
-**手動更新**　0.1.x Beta から正式版への初回移行は手動です。[JSON でバックアップ](https://github.com/BYD76/azur-observatory/blob/v1.0.8/docs/GUIDE.md#backup)を取り、タスクトレイから旧版を終了して、インストーラーを実行するか、新しいポータブル版に切り替えてください。移行後は旧版に戻さないでください。
-
-**图表提示**　「和理论相比」里的圆点可能重叠，个别抽数在分布图里也可能落到相邻一栏。核对具体花费时，请看上方金色横条右侧的数字。
-
-**グラフについて**　「理論値と比較」では点が重なったり、一部の回数が隣の区間に集計されたりすることがあります。各 ★5 までの正確な回数は、上の金色のバーの右側で確認してください。
+プランを保存し、JSON バックアップを書き出してから、「設定 → アプリの更新」で更新を確認してください。
 
 ### 使用前请确认 · ご利用の前に
 
@@ -49,10 +36,10 @@
 >
 > **単発でも自動でもキーやマウスを操作するため、誤操作やアカウントの利用制限・停止のおそれがあります。** ゲーム画面の読み取りと F8 は日本版専用です。[画像・テキスト・表の手動取り込み](https://github.com/BYD76/azur-observatory/blob/v1.0.8/docs/GUIDE.md#import)もできます。中国本土版の画像の読み取りは試験中のため非推奨です。日本版の記録と混ぜないでください。
 
-档案和截图在本机处理，观测所不提供云端恢复。同意后会联网获取资料，默认向 GitHub 检查新的正式版。接收方可见 IP 地址等请求信息。[反馈问题](https://github.com/BYD76/azur-observatory/issues)请用虚构数据，不要附上 UID、截图或备份。[第三方组件源码](https://github.com/BYD76/azur-observatory/releases/download/v1.0.8/AzurObservatory-Sources-Electron45.6.1-GEOS3.14.1.zip)
+档案和截图在本机处理，观测所不提供云端恢复。同意后会联网获取资料，默认向 GitHub 检查新的正式版。接收方可见 IP 地址等请求信息。[反馈问题](https://github.com/BYD76/azur-observatory/issues)请用虚构数据，不要附上 UID、截图或备份。[第三方组件源码](https://github.com/BYD76/azur-observatory/releases/download/v1.0.9/AzurObservatory-Sources-Electron45.6.1-GEOS3.14.1.zip)
 
-履歴と画像は PC 上で処理します。観測所にクラウド復元機能はありません。同意後は資料を取得し、既定では GitHub で新しい正式版の有無を確認します。接続先には IP アドレスなどの通信情報が伝わります。[不具合の報告](https://github.com/BYD76/azur-observatory/issues)には架空のデータを使い、UID・画像・バックアップを添付しないでください。[第三者のコンポーネントのソースコード](https://github.com/BYD76/azur-observatory/releases/download/v1.0.8/AzurObservatory-Sources-Electron45.6.1-GEOS3.14.1.zip)
+履歴と画像は PC 上で処理します。観測所にクラウド復元機能はありません。同意後は資料を取得し、既定では GitHub で新しい正式版の有無を確認します。接続先には IP アドレスなどの通信情報が伝わります。[不具合の報告](https://github.com/BYD76/azur-observatory/issues)には架空のデータを使い、UID・画像・バックアップを添付しないでください。[第三者のコンポーネントのソースコード](https://github.com/BYD76/azur-observatory/releases/download/v1.0.9/AzurObservatory-Sources-Electron45.6.1-GEOS3.14.1.zip)
 
-分享请转发[本版下载页](https://github.com/BYD76/azur-observatory/releases/tag/v1.0.8)。转售、重新打包或再分发前，请查阅本版许可。
+分享请转发[最新正式版下载页](https://github.com/BYD76/azur-observatory/releases/latest)。转售、重新打包或再分发前，请查阅本版许可。
 
-紹介には[このバージョンの配布ページ](https://github.com/BYD76/azur-observatory/releases/tag/v1.0.8)をお使いください。転売・再パッケージ化・再配布の前に、この版の利用条件をご確認ください。
+紹介には[最新の正式版の配布ページ](https://github.com/BYD76/azur-observatory/releases/latest)をお使いください。転売・再パッケージ化・再配布の前に、この版の利用条件をご確認ください。
