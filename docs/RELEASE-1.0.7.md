@@ -1,12 +1,14 @@
 ## 星原观测所 1.0.7 正式版 · 星原観測所 1.0.7 正式版
 
+开发 / 制作　**[白叶](https://github.com/BYD76)**　·　[BYD76/azur-observatory](https://github.com/BYD76/azur-observatory)　·　[本版许可 / 利用条件](https://github.com/BYD76/azur-observatory/blob/v1.0.7/docs/LICENSE-public.txt)
+
 **Windows x64**　[简体中文安装版](https://github.com/BYD76/azur-observatory/releases/download/v1.0.7/AzurObservatory-1.0.7-x64.exe) · [简体中文便携版](https://github.com/BYD76/azur-observatory/releases/download/v1.0.7/AzurObservatory-1.0.7-portable.exe) · [SHA-256](https://github.com/BYD76/azur-observatory/releases/download/v1.0.7/SHA256SUMS.txt)
 
 **Windows x64**　[日本語インストール版](https://github.com/BYD76/azur-observatory/releases/download/v1.0.7/AzurObservatory-1.0.7-ja-x64.exe) · [日本語ポータブル版](https://github.com/BYD76/azur-observatory/releases/download/v1.0.7/AzurObservatory-1.0.7-ja-portable.exe) · [SHA-256](https://github.com/BYD76/azur-observatory/releases/download/v1.0.7/SHA256SUMS.txt)
 
-白叶Lucet 制作的非官方工具，供个人免费、非商业使用。可整理《蓝色星原：旅谣》日服一个账号的抽卡履历，查看保底进度和预算。下载一个 EXE 即可，安装版和便携版启动时都会请求管理员权限。EXE 没有 Windows 代码签名。[使用指南](https://github.com/BYD76/azur-observatory/blob/v1.0.7/docs/GUIDE.md) · [许可与隐私](https://github.com/BYD76/azur-observatory/blob/v1.0.7/docs/LICENSE-public.txt)
+这是非官方工具，供个人免费、非商业使用。可整理《蓝色星原：旅谣》日服一个账号的抽卡履历，查看保底进度和预算。下载一个 EXE 即可，安装版和便携版启动时都会请求管理员权限。EXE 没有 Windows 代码签名。[使用指南](https://github.com/BYD76/azur-observatory/blob/v1.0.7/docs/GUIDE.md) · [许可与隐私](https://github.com/BYD76/azur-observatory/blob/v1.0.7/docs/LICENSE-public.txt)
 
-白叶Lucet が制作した非公式ツールです。個人で非営利目的に限り無料で使えます。『アズールプロミリア』日本版の 1 アカウント分の観測履歴を整理し、天井までの回数や予算を確認できます。EXE は 1 つだけ選んでください。どちらの形式も起動時に管理者権限を求めます。EXE に Windows のコード署名はありません。[使い方](https://github.com/BYD76/azur-observatory/blob/v1.0.7/docs/GUIDE.md) · [利用条件とプライバシー](https://github.com/BYD76/azur-observatory/blob/v1.0.7/docs/LICENSE-public.txt)
+非公式ツールです。個人で非営利目的に限り無料で使えます。『アズールプロミリア』日本版の 1 アカウント分の観測履歴を整理し、天井までの回数や予算を確認できます。EXE は 1 つだけ選んでください。どちらの形式も起動時に管理者権限を求めます。EXE に Windows のコード署名はありません。[使い方](https://github.com/BYD76/azur-observatory/blob/v1.0.7/docs/GUIDE.md) · [利用条件とプライバシー](https://github.com/BYD76/azur-observatory/blob/v1.0.7/docs/LICENSE-public.txt)
 
 ### 本次改动 · 主な変更点
 
@@ -46,3 +48,7 @@
 档案和截图在本机处理，观测所不提供云端恢复。同意后会联网获取资料，默认向 GitHub 检查新的正式版。接收方可见 IP 地址等请求信息。[反馈问题](https://github.com/BYD76/azur-observatory/issues)请用虚构数据，不要附上 UID、截图或备份。[第三方组件源码](https://github.com/BYD76/azur-observatory/releases/download/v1.0.7/AzurObservatory-Sources-Electron45.6.1-GEOS3.14.1.zip)
 
 履歴と画像は PC 上で処理します。観測所にクラウド復元機能はありません。同意後は資料を取得し、既定では GitHub で新しい正式版の有無を確認します。接続先には IP アドレスなどの通信情報が伝わります。[不具合の報告](https://github.com/BYD76/azur-observatory/issues)には架空のデータを使い、UID・画像・バックアップを添付しないでください。[第三者のコンポーネントのソースコード](https://github.com/BYD76/azur-observatory/releases/download/v1.0.7/AzurObservatory-Sources-Electron45.6.1-GEOS3.14.1.zip)
+
+分享请转发[本版下载页](https://github.com/BYD76/azur-observatory/releases/tag/v1.0.7)。转售、重新打包或再分发前，请查阅本版许可。
+
+紹介には[このバージョンの配布ページ](https://github.com/BYD76/azur-observatory/releases/tag/v1.0.7)をお使いください。転売・再パッケージ化・再配布の前に、この版の利用条件をご確認ください。

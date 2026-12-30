@@ -2,9 +2,9 @@
 
 [首页 / トップ](../README.md) · [数据来源 / 出典](SOURCES.md) · [使用指南 / 使い方](GUIDE.md)
 
-**软件作者**　白叶Lucet　**原作**　[《蓝色星原：旅谣》](https://azurpromilia.manjuu.com/home/)　[© Manjuu © Yostar](https://shop.yostar.co.jp/products/detail/6760)
+**软件作者**　[白叶](https://github.com/BYD76)（许可署名为白叶Lucet）　**原作**　[《蓝色星原：旅谣》](https://azurpromilia.manjuu.com/home/)　[© Manjuu © Yostar](https://shop.yostar.co.jp/products/detail/6760)
 
-**アプリ作者**　白叶Lucet　**原作**　[『アズールプロミリア』](https://azurpromilia.jp/)　[© Manjuu © Yostar](https://shop.yostar.co.jp/products/detail/6760)
+**アプリ作者**　[白叶](https://github.com/BYD76)（ライセンス表記は白叶Lucet）　**原作**　[『アズールプロミリア』](https://azurpromilia.jp/)　[© Manjuu © Yostar](https://shop.yostar.co.jp/products/detail/6760)
 
 蓝色星原观测所是玩家独立制作的非官方工具，公开版供个人免费、非商业使用。黄鸡公司（Manjuu）和日本运营方株式会社 Yostar 均未参与开发或维护。本项目不代表官方立场。
 

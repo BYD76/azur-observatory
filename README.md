@@ -8,9 +8,9 @@
 
 ![首页，左边是限定角色，右边是限定灵子。ホームの左が限定キャラ、右が限定アニマです。](docs/images/home.png)
 
-我给自己的《蓝色星原：旅谣》日服账号做了这个非官方工具。它会自动整理抽卡履历、算保底和预算，抽卡由你自己来。
+我是[白叶](https://github.com/BYD76)。我给自己的《蓝色星原：旅谣》日服账号做了这个非官方工具。它会自动整理抽卡履历、算保底和预算，抽卡由你自己来。
 
-『アズールプロミリア』日本版で自分用に作った非公式ツールです。観測履歴の集計や天井・予算の計算は自動で、ガチャを引くのはご自身で。
+[白叶](https://github.com/BYD76)です。『アズールプロミリア』日本版で自分用に作った非公式ツールです。観測履歴の集計や天井・予算の計算は自動で、ガチャを引くのはご自身で。
 
 *上图为 1.0.9 公开版首页。截图使用虚构档案，离线时未加载联网头像与公告。*
 
@@ -23,6 +23,10 @@
 **[1.0.9 正式版](https://github.com/BYD76/azur-observatory/releases/tag/v1.0.9) · Windows x64**
 
 [历次下载 · 旧版と更新履歴](#versions)　[SHA-256](https://github.com/BYD76/azur-observatory/releases/download/v1.0.9/SHA256SUMS.txt)
+
+个人非商业使用免费。分享时请转发[项目发布页](https://github.com/BYD76/azur-observatory/releases)，转售或重新打包请先查看[桌面版许可](docs/RIGHTS.md#license)。
+
+個人で非営利目的に限り無料で使えます。紹介には[配布ページ](https://github.com/BYD76/azur-observatory/releases)のリンクをお使いください。転売・再パッケージ化については[アプリの利用条件](docs/RIGHTS.md#license)をご確認ください。
 
 ### 从 1.0.8 直接更新 · 1.0.8 からアプリ内で更新
 
@@ -37,9 +41,9 @@
 
 ### 手动下载 · 手動ダウンロード
 
-个人免费使用。第一次用建议选安装版。想直接打开就选便携版，下载一个 EXE 即可。中日文包功能相同，只是默认语言不同。
+第一次用建议选安装版。想直接打开就选便携版，下载一个 EXE 即可。中日文包功能相同，只是默认语言不同。
 
-個人向けの無料ツールです。初めてならインストール版がおすすめです。ポータブル版は EXE ファイル1つで起動できます。日本語版と中国語版は初期言語だけが異なります。
+初めてならインストール版がおすすめです。ポータブル版は EXE ファイル1つで起動できます。日本語版と中国語版は初期言語だけが異なります。
 
 - **[简体中文 · 安装版](https://github.com/BYD76/azur-observatory/releases/download/v1.0.9/AzurObservatory-1.0.9-x64.exe)**
 - [简体中文 · 便携版](https://github.com/BYD76/azur-observatory/releases/download/v1.0.9/AzurObservatory-1.0.9-portable.exe)
@@ -255,7 +259,7 @@ PCの買い替えや更新の前に、**「データ → バックアップを�
 
 <br>
 
-**白叶Lucet**　[使用指南 · 使い方](https://github.com/BYD76/azur-observatory/blob/v1.0.9/docs/GUIDE.md)　[常见问题 · よくある質問](https://github.com/BYD76/azur-observatory/blob/v1.0.9/docs/GUIDE.md#faq)　[反馈问题 · 不具合の報告](https://github.com/BYD76/azur-observatory/issues)
+**作者 / 制作　[白叶](https://github.com/BYD76)**　[使用指南 · 使い方](https://github.com/BYD76/azur-observatory/blob/v1.0.9/docs/GUIDE.md)　[常见问题 · よくある質問](https://github.com/BYD76/azur-observatory/blob/v1.0.9/docs/GUIDE.md#faq)　[反馈问题 · 不具合の報告](https://github.com/BYD76/azur-observatory/issues)
 
 反馈时请用虚构数据，别公开 UID、真实履历或备份。
 

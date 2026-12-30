@@ -1,10 +1,12 @@
 ## 0.0.9.8 Beta · 早期公开测试版 / 早期公開テスト版
 
+开发 / 制作　**[白叶](https://github.com/BYD76)**　·　[BYD76/azur-observatory](https://github.com/BYD76/azur-observatory)　·　[本版许可 / 利用条件](https://github.com/BYD76/azur-observatory/blob/v0.9.8/docs/LICENSE-public.txt)
+
 > 为统一版本列表，原 0.9.8 现显示为 **0.0.9.8 Beta**。程序和下载文件没有变化，Git 标签、文件名和软件内仍显示 0.9.8。已安装的用户无需重新下载。
 >
 > バージョン一覧の表記を統一し、旧 0.9.8 を **0.0.9.8 Beta** と表示しています。配布ファイルに変更はなく、Git タグ、ファイル名、アプリ内の表記は 0.9.8 のままです。再ダウンロードは不要です。
 
-白叶Lucet · Windows x64 · 《蓝色星原：旅谣》日服 / 『アズールプロミリア』日本版
+Windows x64 · 《蓝色星原：旅谣》日服 / 『アズールプロミリア』日本版
 
 [0.9.7 因玩家菜单超时而撤回](https://github.com/BYD76/azur-observatory/blob/v0.9.8/docs/RELEASE-0.9.7.md)。本次调整了从游戏进入观测履历的步骤。升级前请关闭自动采集，导出备份并从托盘退出旧版。无需清空档案。
 
@@ -55,3 +57,7 @@
 桌面程序按[随包许可](https://github.com/BYD76/azur-observatory/blob/v0.9.8/docs/LICENSE-public.txt)供个人免费、非商业使用。MIT 许可只适用于本仓库公开的算法代码和测试。[数据来源](https://github.com/BYD76/azur-observatory/blob/v0.9.8/docs/SOURCES.md) · [美术与第三方许可](https://github.com/BYD76/azur-observatory/blob/v0.9.8/docs/RIGHTS.md) · [反馈问题，请隐去个人信息](https://github.com/BYD76/azur-observatory/issues)
 
 アプリは[同梱の利用条件](https://github.com/BYD76/azur-observatory/blob/v0.9.8/docs/LICENSE-public.txt)に従い、個人で非営利目的に限り無料で使えます。MIT ライセンスはこのリポジトリで公開した計算コードとテストのみが対象です。[データの出典](https://github.com/BYD76/azur-observatory/blob/v0.9.8/docs/SOURCES.md) · [画像と第三者ライセンス](https://github.com/BYD76/azur-observatory/blob/v0.9.8/docs/RIGHTS.md) · [個人情報を伏せて問題を報告](https://github.com/BYD76/azur-observatory/issues)
+
+分享请转发[本版下载页](https://github.com/BYD76/azur-observatory/releases/tag/v0.9.8)。转售、重新打包或再分发前，请查阅本版许可。
+
+紹介には[このバージョンの配布ページ](https://github.com/BYD76/azur-observatory/releases/tag/v0.9.8)をお使いください。転売・再パッケージ化・再配布の前に、この版の利用条件をご確認ください。
