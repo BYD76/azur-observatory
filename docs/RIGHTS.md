@@ -46,13 +46,21 @@
 
 **公開コード**　[アルゴリズムのソースコード](../src/)と[テスト](../test/)には [MIT ライセンス](../LICENSE)が適用されます。複製・配布の際は著作権表示と許諾表示を残してください。
 
-**桌面应用**　[1.0.9](https://github.com/BYD76/azur-observatory/releases/tag/v1.0.9) 按[公开桌面版许可](LICENSE-public.txt)分发。个人可在自己的设备上免费安装、运行、更新和备份，限非商业用途。完整应用和插图不适用本仓库的 MIT 许可。对于作者有权许可且未另行授权的程序部分，商业利用、转售、重新打包与再分发需另获许可。分享请用发布页链接。
+**桌面应用**　[1.1.0](https://github.com/BYD76/azur-observatory/releases/tag/v1.1.0) 按[公开桌面版许可](LICENSE-public.txt)分发。个人可在自己的设备上免费安装、运行、更新和备份，限非商业用途。完整应用和插图不适用本仓库的 MIT 许可。对于作者有权许可且未另行授权的程序部分，商业利用、转售、重新打包与再分发需另获许可。分享请用发布页链接。
 
-**デスクトップアプリ**　[1.0.9](https://github.com/BYD76/azur-observatory/releases/tag/v1.0.9) には[デスクトップ公開版の利用条件](LICENSE-public.txt)が適用されます。個人で非営利目的に限り、自分の端末で無料でインストール、実行、更新、バックアップができます。アプリ全体やイラストには、このリポジトリの MIT ライセンスは適用されません。作者が許諾できるプログラムのうち別途許諾されていない部分の営利利用、転売、再パッケージ化、再配布には別途許可が必要です。紹介にはリリースページのリンクをご利用ください。
+**デスクトップアプリ**　[1.1.0](https://github.com/BYD76/azur-observatory/releases/tag/v1.1.0) には[デスクトップ公開版の利用条件](LICENSE-public.txt)が適用されます。個人で非営利目的に限り、自分の端末で無料でインストール、実行、更新、バックアップができます。アプリ全体やイラストには、このリポジトリの MIT ライセンスは適用されません。作者が許諾できるプログラムのうち別途許諾されていない部分の営利利用、転売、再パッケージ化、再配布には別途許可が必要です。紹介にはリリースページのリンクをご利用ください。
 
 **第三方内容**　库、字体、OCR 引擎、模型和语言数据各有许可，见程序目录中的 `resources/notices` 和组件随附文件。公告、图鉴、攻略和网站图片归各自权利人所有。[来源链接](SOURCES.md#references)供核对，未授予转载权。
 
 **第三者のコンテンツ**　ライブラリ、フォント、OCR エンジン、モデル、言語データにはそれぞれのライセンスが適用されます。アプリ内の `resources/notices` と各コンポーネントの同梱文書をご確認ください。お知らせ、図鑑、攻略記事、ウェブサイトの画像の権利は各権利者に帰属します。[出典へのリンク](SOURCES.md#references)は確認用であり、転載を許諾するものではありません。
+
+**版本与组件**　1.1.0 的公开桌面版使用说明为 public-9。1.0.9 的[原版说明](https://github.com/BYD76/azur-observatory/blob/v1.0.9/docs/LICENSE-public.txt)仍可查阅。1.1.0 按 UID 在本机区分档案。导出图片不自动添加 UID，昵称可以留空。JSON 备份可能包含原始导入内容和标记删除的记录，请勿公开。
+
+**バージョンとコンポーネント**　1.1.0 のデスクトップ公開版の利用条件は public-9 です。[1.0.9 の利用条件](https://github.com/BYD76/azur-observatory/blob/v1.0.9/docs/LICENSE-public.txt)もご覧いただけます。1.1.0 では端末内で UID ごとに記録を管理します。画像には UID を自動で追加せず、名前は空欄にできます。JSON には取り込み元の内容や削除済みの記録が残る場合があるため、公開しないでください。
+
+**1.1.0 组件资料**　[第三方组件告知](third-party-notices.md)列出随包声明的位置。另见安装目录下的 `resources/notices/ocr-licenses.txt`，其中包括 ONNX Runtime DirectML 1.24.4 与 Microsoft DirectML 1.15.4 的声明位置。FFmpeg 和 GEOS 源码见 [1.1.0 发行页](https://github.com/BYD76/azur-observatory/releases/tag/v1.1.0) 的 `AzurObservatory-Sources-Electron45.6.1-GEOS3.14.1.zip`，压缩包内的 SHASUMS256.txt 列出了各文件摘要。
+
+**1.1.0 の関連資料**　[第三者のソフトウェアと権利表示](third-party-notices.md)に同梱文書の場所を記載しています。ONNX Runtime DirectML 1.24.4 と Microsoft DirectML 1.15.4 については `resources/notices/ocr-licenses.txt` をご覧ください。FFmpeg と GEOS のソースコードは [1.1.0 のリリースページ](https://github.com/BYD76/azur-observatory/releases/tag/v1.1.0) の `AzurObservatory-Sources-Electron45.6.1-GEOS3.14.1.zip` にあります。圧縮ファイル内の SHASUMS256.txt で各ファイルのハッシュ値を確認できます。
 
 [下载 1.0.9 随附的 FFmpeg 和 GEOS 源码](https://github.com/BYD76/azur-observatory/releases/download/v1.0.9/AzurObservatory-Sources-Electron45.6.1-GEOS3.14.1.zip)。如需[已撤回的 1.0.0](RELEASE-1.0.0.md) 对应的组件源码，可在 [Issues](https://github.com/BYD76/azur-observatory/issues) 注明版本和文件名，无需提供个人资料。个人使用限制不影响第三方许可及适用法律赋予的权利，详见随包的 `LICENSE.txt` 与 `THIRD-PARTY-NOTICES.md`。
 
